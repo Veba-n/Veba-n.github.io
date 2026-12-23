@@ -1,0 +1,609 @@
+{
+  "words": [
+    {
+      "word": "Boğazında",
+      "start": 20.0,
+      "end": 21.35
+    },
+    {
+      "word": "düğümlenen",
+      "start": 21.56,
+      "end": 22.84
+    },
+    {
+      "word": "hıçkırık",
+      "start": 22.8,
+      "end": 24.77
+    },
+    {
+      "word": "olayım",
+      "start": 25.06,
+      "end": 26.34
+    },
+    {
+      "word": "Unutma",
+      "start": 27.82,
+      "end": 29.17
+    },
+    {
+      "word": "beni,",
+      "start": 29.22,
+      "end": 30.53
+    },
+    {
+      "word": "unutama",
+      "start": 30.58,
+      "end": 34.03
+    },
+    {
+      "word": "beni",
+      "start": 34.08,
+      "end": 35.08
+    },
+    {
+      "word": "Gözünden",
+      "start": 38.52,
+      "end": 39.91
+    },
+    {
+      "word": "damlayamayan",
+      "start": 39.96,
+      "end": 41.27
+    },
+    {
+      "word": "gözyaşın",
+      "start": 41.32,
+      "end": 43.35
+    },
+    {
+      "word": "olayım",
+      "start": 43.78,
+      "end": 45.14
+    },
+    {
+      "word": "Unutma",
+      "start": 46.7,
+      "end": 48.05
+    },
+    {
+      "word": "beni,",
+      "start": 48.1,
+      "end": 49.43
+    },
+    {
+      "word": "unutama",
+      "start": 49.48,
+      "end": 52.95
+    },
+    {
+      "word": "beni",
+      "start": 53.0,
+      "end": 53.94
+    },
+    {
+      "word": "Gölgen",
+      "start": 56.24,
+      "end": 57.37
+    },
+    {
+      "word": "gibi",
+      "start": 57.8,
+      "end": 58.24
+    },
+    {
+      "word": "adım",
+      "start": 57.92,
+      "end": 59.63
+    },
+    {
+      "word": "adım",
+      "start": 60.1,
+      "end": 60.82
+    },
+    {
+      "word": "Her",
+      "start": 60.8,
+      "end": 61.49
+    },
+    {
+      "word": "solukta",
+      "start": 62.02,
+      "end": 62.78
+    },
+    {
+      "word": "benim",
+      "start": 62.6,
+      "end": 64.23
+    },
+    {
+      "word": "adım",
+      "start": 64.72,
+      "end": 65.36
+    },
+    {
+      "word": "Ben",
+      "start": 65.32,
+      "end": 66.19
+    },
+    {
+      "word": "nasıl",
+      "start": 66.72,
+      "end": 67.22
+    },
+    {
+      "word": "ki",
+      "start": 66.94,
+      "end": 67.43
+    },
+    {
+      "word": "unutmadım",
+      "start": 67.48,
+      "end": 69.97
+    },
+    {
+      "word": "Sen",
+      "start": 70.02,
+      "end": 70.99
+    },
+    {
+      "word": "de",
+      "start": 71.4,
+      "end": 71.55
+    },
+    {
+      "word": "unutma",
+      "start": 71.8,
+      "end": 72.5
+    },
+    {
+      "word": "beni,",
+      "start": 72.98,
+      "end": 73.52
+    },
+    {
+      "word": "unutama",
+      "start": 75.36,
+      "end": 76.902
+    },
+    {
+      "word": "beni",
+      "start": 76.952,
+      "end": 77.78
+    },
+    {
+      "word": "Gölgen",
+      "start": 79.72,
+      "end": 81.07
+    },
+    {
+      "word": "gibi",
+      "start": 81.34,
+      "end": 81.72
+    },
+    {
+      "word": "adım",
+      "start": 81.92,
+      "end": 83.33
+    },
+    {
+      "word": "adım",
+      "start": 83.72,
+      "end": 84.32
+    },
+    {
+      "word": "Her",
+      "start": 84.36,
+      "end": 85.03
+    },
+    {
+      "word": "solukta",
+      "start": 85.08,
+      "end": 86.17
+    },
+    {
+      "word": "benim",
+      "start": 86.22,
+      "end": 88.15
+    },
+    {
+      "word": "adım",
+      "start": 88.5,
+      "end": 89.12
+    },
+    {
+      "word": "Ben",
+      "start": 89.2,
+      "end": 90.03
+    },
+    {
+      "word": "nasıl",
+      "start": 90.44,
+      "end": 91.12
+    },
+    {
+      "word": "ki",
+      "start": 91.3,
+      "end": 91.45
+    },
+    {
+      "word": "unutmadım",
+      "start": 91.54,
+      "end": 93.85
+    },
+    {
+      "word": "Sen",
+      "start": 93.9,
+      "end": 94.75
+    },
+    {
+      "word": "de",
+      "start": 95.28,
+      "end": 95.43
+    },
+    {
+      "word": "unutma",
+      "start": 95.62,
+      "end": 96.3
+    },
+    {
+      "word": "beni,",
+      "start": 96.2,
+      "end": 98.35
+    },
+    {
+      "word": "unutama",
+      "start": 98.4,
+      "end": 100.59
+    },
+    {
+      "word": "beni",
+      "start": 100.64,
+      "end": 103.2
+    },
+    {
+      "word": "Bitmek",
+      "start": 116.74,
+      "end": 118.09
+    },
+    {
+      "word": "bilmez",
+      "start": 118.5,
+      "end": 119.46
+    },
+    {
+      "word": "kapkaranlık",
+      "start": 119.02,
+      "end": 121.25
+    },
+    {
+      "word": "geceler",
+      "start": 121.3,
+      "end": 123.23
+    },
+    {
+      "word": "boyunca",
+      "start": 123.64,
+      "end": 124.9
+    },
+    {
+      "word": "Unutma",
+      "start": 126.62,
+      "end": 127.97
+    },
+    {
+      "word": "beni,",
+      "start": 128.02,
+      "end": 129.33
+    },
+    {
+      "word": "unutama",
+      "start": 129.38,
+      "end": 132.79
+    },
+    {
+      "word": "beni",
+      "start": 132.84,
+      "end": 134.04
+    },
+    {
+      "word": "Ayrılığın",
+      "start": 136.88,
+      "end": 138.16
+    },
+    {
+      "word": "acısını",
+      "start": 137.78,
+      "end": 139.89
+    },
+    {
+      "word": "kalbinde",
+      "start": 139.94,
+      "end": 142.17
+    },
+    {
+      "word": "duyunca",
+      "start": 142.66,
+      "end": 143.96
+    },
+    {
+      "word": "Unutma",
+      "start": 145.82,
+      "end": 147.17
+    },
+    {
+      "word": "beni,",
+      "start": 147.7,
+      "end": 148.2
+    },
+    {
+      "word": "unutama",
+      "start": 148.26,
+      "end": 151.76
+    },
+    {
+      "word": "beni",
+      "start": 151.84,
+      "end": 152.8
+    },
+    {
+      "word": "Sevişirken,",
+      "start": 156.0,
+      "end": 157.42
+    },
+    {
+      "word": "öpüşürken",
+      "start": 158.12,
+      "end": 159.82
+    },
+    {
+      "word": "Yapayalnız",
+      "start": 159.86,
+      "end": 161.35
+    },
+    {
+      "word": "dolaşırken",
+      "start": 161.4,
+      "end": 164.01
+    },
+    {
+      "word": "Unutmaya",
+      "start": 164.06,
+      "end": 166.01
+    },
+    {
+      "word": "çalışırken",
+      "start": 166.06,
+      "end": 168.79
+    },
+    {
+      "word": "Unutama",
+      "start": 168.84,
+      "end": 170.71
+    },
+    {
+      "word": "beni,",
+      "start": 170.76,
+      "end": 172.23
+    },
+    {
+      "word": "unutama",
+      "start": 172.28,
+      "end": 175.49
+    },
+    {
+      "word": "beni",
+      "start": 175.54,
+      "end": 176.79
+    },
+    {
+      "word": "Sevişirken,",
+      "start": 176.84,
+      "end": 180.34
+    },
+    {
+      "word": "öpüşürken",
+      "start": 181.88,
+      "end": 183.52
+    },
+    {
+      "word": "Yapayalnız",
+      "start": 183.24,
+      "end": 185.13
+    },
+    {
+      "word": "dolaşırken",
+      "start": 185.18,
+      "end": 187.83
+    },
+    {
+      "word": "Unutmaya",
+      "start": 187.88,
+      "end": 189.69
+    },
+    {
+      "word": "çalışırken",
+      "start": 189.74,
+      "end": 192.43
+    },
+    {
+      "word": "Unutama",
+      "start": 192.48,
+      "end": 194.33
+    },
+    {
+      "word": "beni,",
+      "start": 194.38,
+      "end": 196.05
+    },
+    {
+      "word": "unutama",
+      "start": 196.1,
+      "end": 199.11
+    },
+    {
+      "word": "beni",
+      "start": 199.16,
+      "end": 200.3
+    },
+    {
+      "word": "Unutmaya",
+      "start": 213.78,
+      "end": 215.13
+    },
+    {
+      "word": "çalışırken",
+      "start": 215.14,
+      "end": 216.96
+    },
+    {
+      "word": "Sen",
+      "start": 216.58,
+      "end": 217.49
+    },
+    {
+      "word": "de",
+      "start": 217.84,
+      "end": 217.99
+    },
+    {
+      "word": "unutma",
+      "start": 218.2,
+      "end": 219.0
+    },
+    {
+      "word": "beni,",
+      "start": 219.38,
+      "end": 219.92
+    },
+    {
+      "word": "unutama",
+      "start": 221.76,
+      "end": 223.11
+    },
+    {
+      "word": "beni",
+      "start": 223.16,
+      "end": 224.13
+    },
+    {
+      "word": "Sen",
+      "start": 224.18,
+      "end": 226.53
+    },
+    {
+      "word": "de",
+      "start": 226.58,
+      "end": 227.25
+    },
+    {
+      "word": "unutma",
+      "start": 227.68,
+      "end": 228.36
+    },
+    {
+      "word": "beni,",
+      "start": 228.88,
+      "end": 229.56
+    },
+    {
+      "word": "unutama",
+      "start": 233.82,
+      "end": 234.82
+    },
+    {
+      "word": "beni",
+      "start": 235.38,
+      "end": 235.88
+    }
+  ],
+  "audio_features": {
+    "duration": 247.62,
+    "tempo": 99.4,
+    "energy_mean": 0.1465,
+    "energy_std": 0.0632,
+    "spectral_centroid_mean": 2579.7
+  },
+  "creative_vision": {
+    "song_analysis": {
+      "artist": "Esmeray",
+      "title": "Unutama Beni",
+      "album": "Unutama Beni",
+      "cover_image_path": "/home/Veba/Projeler/lyric/output/covers/Esmeray - Unutama Beni.png",
+      "genius_url": "https://genius.com/Esmeray-unutama-beni-lyrics",
+      "detected_language": "tr",
+      "genre": "Pop / Ballad",
+      "mood": "melancholic",
+      "energy_level": 0.15,
+      "tempo_bpm": 99.4,
+      "emotional_arc": [
+        {
+          "section": "intro",
+          "time_start": "0:00",
+          "time_end": "0:15",
+          "emotion": "nostalgic"
+        },
+        {
+          "section": "verse",
+          "time_start": "0:15",
+          "time_end": "1:00",
+          "emotion": "melancholic"
+        },
+        {
+          "section": "chorus",
+          "time_start": "1:00",
+          "time_end": "1:45",
+          "emotion": "passionate"
+        },
+        {
+          "section": "bridge",
+          "time_start": "1:45",
+          "time_end": "2:15",
+          "emotion": "heartbroken"
+        },
+        {
+          "section": "outro",
+          "time_start": "2:15",
+          "time_end": "4:07",
+          "emotion": "fading"
+        }
+      ],
+      "full_lyrics": "Boğazında düğümlenen hıçkırık olayım\nUnutma beni, unutama beni\nGözünden damlayamayan gözyaşın olayım\nUnutma beni, unutama beni\nGölgen gibi adım adım\nHer solukta benim adım\nBen nasıl ki unutmadım\nSen de unutma beni, unutama beni\nGölgen gibi adım adım\nHer solukta benim adım\nBen nasıl ki unutmadım\nSen de unutma beni, unutama beni\nBitmek bilmez kapkaranlık geceler boyunca\nUnutma beni, unutama beni\nAyrılığın acısını kalbinde duyunca\nUnutma beni, unutama beni\nSevişirken, öpüşürken\nYapayalnız dolaşırken\nUnutmaya çalışırken\nUnutama beni, unutama beni\nSevişirken, öpüşürken\nYapayalnız dolaşırken\nUnutmaya çalışırken\nUnutama beni, unutama beni\nUnutmaya çalışırken\nSen de unutma beni, unutama beni\nSen de unutma beni, unutama beni"
+    },
+    "visual_design": {
+      "font_category": "elegant-serif",
+      "font_weight": "medium",
+      "background_style": "dark-gradient-with-particles",
+      "color_palette": {
+        "background_primary": "#090a10",
+        "background_secondary": "#120c18",
+        "text_primary": "#f5f6fa",
+        "text_highlight": "#ff2a70",
+        "accent": "#00f0ff",
+        "neon_primary": "#ff2a70",
+        "neon_secondary": "#00f0ff"
+      }
+    },
+    "animation_style": {
+      "text_entrance": "fade-up",
+      "text_exit": "fade-out",
+      "highlight_effect": "glow",
+      "transition_speed": "slow",
+      "particle_effect": "floating-dust"
+    },
+    "lyric_formatting": {
+      "display_mode": "phrase",
+      "max_words_per_screen": 5,
+      "emphasis_words": [
+        "hıçkırık",
+        "unutma",
+        "unutama",
+        "gözyaşın",
+        "gölgen",
+        "solukta",
+        "kapkaranlık",
+        "ayrılığın",
+        "yapayalnız"
+      ]
+    }
+  }
+}

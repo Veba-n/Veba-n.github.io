@@ -1,0 +1,571 @@
+{
+  "words": [
+    {
+      "word": "Ne",
+      "start": 0.52,
+      "end": 0.67
+    },
+    {
+      "word": "sevdadan",
+      "start": 0.72,
+      "end": 1.74
+    },
+    {
+      "word": "döndü",
+      "start": 1.86,
+      "end": 2.36
+    },
+    {
+      "word": "başım",
+      "start": 2.56,
+      "end": 3.14
+    },
+    {
+      "word": "ne",
+      "start": 3.34,
+      "end": 3.49
+    },
+    {
+      "word": "kaybettim",
+      "start": 3.3899999999999997,
+      "end": 4.05
+    },
+    {
+      "word": "kendimi",
+      "start": 4.13,
+      "end": 4.61
+    },
+    {
+      "word": "Hepsi",
+      "start": 6.02,
+      "end": 6.81
+    },
+    {
+      "word": "poz,",
+      "start": 7.08,
+      "end": 7.38
+    },
+    {
+      "word": "hepsi",
+      "start": 7.5,
+      "end": 7.98
+    },
+    {
+      "word": "unutmak",
+      "start": 7.98,
+      "end": 8.99
+    },
+    {
+      "word": "içindi",
+      "start": 9.04,
+      "end": 10.73
+    },
+    {
+      "word": "hâlimi",
+      "start": 10.78,
+      "end": 11.95
+    },
+    {
+      "word": "Hayatım",
+      "start": 12.0,
+      "end": 13.21
+    },
+    {
+      "word": "karpuz",
+      "start": 13.44,
+      "end": 14.04
+    },
+    {
+      "word": "kabuğundan",
+      "start": 14.16,
+      "end": 15.3
+    },
+    {
+      "word": "bozma",
+      "start": 15.38,
+      "end": 16.83
+    },
+    {
+      "word": "bir",
+      "start": 17.08,
+      "end": 17.28
+    },
+    {
+      "word": "tekne",
+      "start": 17.38,
+      "end": 17.84
+    },
+    {
+      "word": "mi?",
+      "start": 17.96,
+      "end": 18.48
+    },
+    {
+      "word": "Beni",
+      "start": 18.56,
+      "end": 18.94
+    },
+    {
+      "word": "rüzgârsız",
+      "start": 19.08,
+      "end": 20.26
+    },
+    {
+      "word": "bıraksın",
+      "start": 20.46,
+      "end": 21.44
+    },
+    {
+      "word": "Yoruldum,",
+      "start": 23.24,
+      "end": 25.19
+    },
+    {
+      "word": "yıktım,",
+      "start": 25.44,
+      "end": 26.06
+    },
+    {
+      "word": "dağıttım",
+      "start": 26.4,
+      "end": 27.28
+    },
+    {
+      "word": "elimle",
+      "start": 27.44,
+      "end": 28.83
+    },
+    {
+      "word": "kurduğumu",
+      "start": 29.16,
+      "end": 30.14
+    },
+    {
+      "word": "Bugün",
+      "start": 29.98,
+      "end": 30.65
+    },
+    {
+      "word": "vazgeçtiğimi",
+      "start": 30.7,
+      "end": 32.95
+    },
+    {
+      "word": "niye",
+      "start": 33.0,
+      "end": 33.814
+    },
+    {
+      "word": "dünden",
+      "start": 33.864,
+      "end": 34.75
+    },
+    {
+      "word": "sorduğumu",
+      "start": 35.22,
+      "end": 36.08
+    },
+    {
+      "word": "Her",
+      "start": 35.98,
+      "end": 36.55
+    },
+    {
+      "word": "olup",
+      "start": 36.86,
+      "end": 37.22
+    },
+    {
+      "word": "biteni",
+      "start": 37.48,
+      "end": 38.1
+    },
+    {
+      "word": "böyle",
+      "start": 37.9,
+      "end": 38.65
+    },
+    {
+      "word": "kadere",
+      "start": 38.7,
+      "end": 40.63
+    },
+    {
+      "word": "yorduğumu",
+      "start": 40.98,
+      "end": 42.18
+    },
+    {
+      "word": "Anladım,",
+      "start": 42.06,
+      "end": 43.13
+    },
+    {
+      "word": "biraz",
+      "start": 43.66,
+      "end": 44.1
+    },
+    {
+      "word": "utandım",
+      "start": 44.6,
+      "end": 45.88
+    },
+    {
+      "word": "Bittim,",
+      "start": 131.97,
+      "end": 133.58
+    },
+    {
+      "word": "benden",
+      "start": 133.85,
+      "end": 134.47
+    },
+    {
+      "word": "bu",
+      "start": 134.63,
+      "end": 134.78
+    },
+    {
+      "word": "kadar;",
+      "start": 134.79,
+      "end": 135.39
+    },
+    {
+      "word": "akacak",
+      "start": 135.01,
+      "end": 136.46
+    },
+    {
+      "word": "su",
+      "start": 136.83,
+      "end": 136.98
+    },
+    {
+      "word": "durmaz,",
+      "start": 137.27,
+      "end": 137.83
+    },
+    {
+      "word": "akar",
+      "start": 137.89,
+      "end": 138.43
+    },
+    {
+      "word": "Söylendiğim",
+      "start": 138.47,
+      "end": 140.38
+    },
+    {
+      "word": "kader",
+      "start": 140.83,
+      "end": 141.59
+    },
+    {
+      "word": "benim",
+      "start": 141.51,
+      "end": 142.42
+    },
+    {
+      "word": "aptallığım",
+      "start": 142.83,
+      "end": 144.51
+    },
+    {
+      "word": "Yansın",
+      "start": 144.11,
+      "end": 145.54
+    },
+    {
+      "word": "yanacak",
+      "start": 145.85,
+      "end": 146.61
+    },
+    {
+      "word": "gemiler,",
+      "start": 146.63,
+      "end": 147.45
+    },
+    {
+      "word": "dönmem",
+      "start": 147.41,
+      "end": 148.4
+    },
+    {
+      "word": "çok",
+      "start": 148.85,
+      "end": 149.07
+    },
+    {
+      "word": "uzak",
+      "start": 149.13,
+      "end": 149.49
+    },
+    {
+      "word": "geriler",
+      "start": 149.57,
+      "end": 150.51
+    },
+    {
+      "word": "Kaçtım",
+      "start": 151.13,
+      "end": 151.69
+    },
+    {
+      "word": "kendi",
+      "start": 151.83,
+      "end": 152.37
+    },
+    {
+      "word": "yoluma,",
+      "start": 151.97,
+      "end": 153.28
+    },
+    {
+      "word": "kalbim",
+      "start": 153.33,
+      "end": 154.56
+    },
+    {
+      "word": "saklandığım",
+      "start": 154.83,
+      "end": 156.47
+    },
+    {
+      "word": "Bir",
+      "start": 156.31,
+      "end": 156.94
+    },
+    {
+      "word": "yol",
+      "start": 157.27,
+      "end": 157.65
+    },
+    {
+      "word": "var",
+      "start": 157.79,
+      "end": 158.03
+    },
+    {
+      "word": "ki",
+      "start": 158.17,
+      "end": 158.41
+    },
+    {
+      "word": "dönülmez,",
+      "start": 158.49,
+      "end": 159.63
+    },
+    {
+      "word": "gözyaşım",
+      "start": 159.93,
+      "end": 160.69
+    },
+    {
+      "word": "da",
+      "start": 162.47,
+      "end": 163.96
+    },
+    {
+      "word": "silinmez",
+      "start": 164.01,
+      "end": 165.528
+    },
+    {
+      "word": "Doğrusu",
+      "start": 165.548,
+      "end": 165.728
+    },
+    {
+      "word": "hiç",
+      "start": 165.748,
+      "end": 165.898
+    },
+    {
+      "word": "bilinmez",
+      "start": 165.888,
+      "end": 166.068
+    },
+    {
+      "word": "ne",
+      "start": 166.108,
+      "end": 166.258
+    },
+    {
+      "word": "kadar",
+      "start": 166.348,
+      "end": 166.808
+    },
+    {
+      "word": "yaşayacağım",
+      "start": 166.928,
+      "end": 168.248
+    },
+    {
+      "word": "Bir",
+      "start": 167.85,
+      "end": 168.94
+    },
+    {
+      "word": "yol",
+      "start": 169.228,
+      "end": 169.588
+    },
+    {
+      "word": "var",
+      "start": 169.71,
+      "end": 169.97
+    },
+    {
+      "word": "ki",
+      "start": 170.07,
+      "end": 170.22
+    },
+    {
+      "word": "dönülmez,",
+      "start": 170.49,
+      "end": 171.77
+    },
+    {
+      "word": "gözyaşım",
+      "start": 171.91,
+      "end": 172.67
+    },
+    {
+      "word": "da",
+      "start": 174.63,
+      "end": 175.92
+    },
+    {
+      "word": "silinmez",
+      "start": 175.97,
+      "end": 177.465
+    },
+    {
+      "word": "Doğrusu",
+      "start": 177.485,
+      "end": 177.665
+    },
+    {
+      "word": "hiç",
+      "start": 177.685,
+      "end": 177.805
+    },
+    {
+      "word": "bilinmez",
+      "start": 177.825,
+      "end": 177.975
+    },
+    {
+      "word": "ne",
+      "start": 178.095,
+      "end": 178.245
+    },
+    {
+      "word": "kadar",
+      "start": 178.315,
+      "end": 178.755
+    },
+    {
+      "word": "yaşayacağım",
+      "start": 178.815,
+      "end": 180.335
+    }
+  ],
+  "audio_features": {
+    "duration": 210.95,
+    "tempo": 161.5,
+    "energy_mean": 0.1717,
+    "energy_std": 0.0717,
+    "spectral_centroid_mean": 1725.5
+  },
+  "creative_vision": {
+    "song_analysis": {
+      "artist": "Yüzyüzeyken Konuşuruz",
+      "title": "Durmaz Akar",
+      "album": "Durmaz Akar - Single",
+      "cover_image_path": "/home/Veba/Projeler/lyric/output/pool/yuzyuzeyken_konusuruz_durmaz_akar/cover.png",
+      "genius_url": "https://genius.com/Yuzyuzeyken-konusuruz-durmaz-akar-lyrics",
+      "detected_language": "tr",
+      "genre": "Alternatif Pop / Rock",
+      "mood": "melancholic",
+      "energy_level": 0.1717,
+      "tempo_bpm": 161.5,
+      "emotional_arc": [
+        {
+          "section": "intro",
+          "time_start": "0:00",
+          "time_end": "0:15",
+          "emotion": "sakin ve sorgulayıcı"
+        },
+        {
+          "section": "verse",
+          "time_start": "0:15",
+          "time_end": "0:45",
+          "emotion": "hüzünlü ve yorgun"
+        },
+        {
+          "section": "pre-chorus",
+          "time_start": "0:45",
+          "time_end": "1:10",
+          "emotion": "pişman ve kabulleniş"
+        },
+        {
+          "section": "chorus",
+          "time_start": "1:10",
+          "time_end": "1:50",
+          "emotion": "güçlü ve isyankâr"
+        },
+        {
+          "section": "bridge",
+          "time_start": "1:50",
+          "time_end": "2:30",
+          "emotion": "derin ve iç gözlem"
+        },
+        {
+          "section": "outro",
+          "time_start": "2:30",
+          "time_end": "3:30",
+          "emotion": "dingin ve sarsıcı"
+        }
+      ],
+      "full_lyrics": "[Bölüm]\nNe sevdadan döndü başım ne kaybettim kendimi\nHepsi poz, hepsi unutmak içindi hâlimi\nHayatım karpuz kabuğundan bozma bir tekne mi?\nBeni rüzgârsız bıraksın\nYoruldum, yıktım, dağıttım elimle kurduğumu\nBugün vazgeçtiğimi niye dünden sorduğumu\nHer olup biteni böyle kadere yorduğumu\nAnladım, biraz utandım\n\n[Nakarat]\nBittim, benden bu kadar; akacak su durmaz, akar\nSöylendiğim kader benim aptallığım\nYansın yanacak gemiler, dönmem çok uzak geriler\nKaçtım kendi yoluma, kalbim saklandığım\nBir yol var ki dönülmez, gözyaşım da silinmez\nDoğrusu hiç bilinmez ne kadar yaşayacağım\nBir yol var ki dönülmez, gözyaşım da silinmez\nDoğrusu hiç bilinmez ne kadar yaşayacağım"
+    },
+    "visual_design": {
+      "font_category": "elegant-serif",
+      "font_weight": "medium",
+      "background_style": "blurred-texture",
+      "color_palette": {
+        "background_primary": "#121216",
+        "background_secondary": "#1a1a24",
+        "text_primary": "#f5f6fa",
+        "text_highlight": "#d4a373",
+        "accent": "#99582a",
+        "neon_primary": "#d4a373",
+        "neon_secondary": "#99582a"
+      }
+    },
+    "animation_style": {
+      "text_entrance": "fade-up",
+      "text_exit": "fade-out",
+      "highlight_effect": "color-change",
+      "transition_speed": "slow",
+      "particle_effect": "floating-dust"
+    },
+    "lyric_formatting": {
+      "display_mode": "phrase",
+      "max_words_per_screen": 6,
+      "emphasis_words": [
+        "karpuz",
+        "yoruldum",
+        "dağıttım",
+        "vazgeçtiğimi",
+        "bittim",
+        "akacak",
+        "aptallığım",
+        "gemiler",
+        "dönülmez",
+        "silinmez"
+      ]
+    }
+  }
+}

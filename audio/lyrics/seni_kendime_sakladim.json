@@ -1,0 +1,551 @@
+{
+  "words": [
+    {
+      "word": "Onu",
+      "start": 43.08,
+      "end": 44.022
+    },
+    {
+      "word": "bunu",
+      "start": 44.042,
+      "end": 44.742
+    },
+    {
+      "word": "bilmem,",
+      "start": 45.004,
+      "end": 45.946
+    },
+    {
+      "word": "anlamam",
+      "start": 45.966,
+      "end": 47.379
+    },
+    {
+      "word": "Kim",
+      "start": 47.479,
+      "end": 47.86
+    },
+    {
+      "word": "ne",
+      "start": 47.88,
+      "end": 48.261
+    },
+    {
+      "word": "derse",
+      "start": 48.281,
+      "end": 49.043
+    },
+    {
+      "word": "desin",
+      "start": 49.063,
+      "end": 49.825
+    },
+    {
+      "word": "lan!",
+      "start": 49.845,
+      "end": 50.226
+    },
+    {
+      "word": "Arkanızdan",
+      "start": 59.207,
+      "end": 59.925
+    },
+    {
+      "word": "yol",
+      "start": 59.945,
+      "end": 60.145
+    },
+    {
+      "word": "almam",
+      "start": 60.165,
+      "end": 60.524
+    },
+    {
+      "word": "Onlar",
+      "start": 60.544,
+      "end": 60.864
+    },
+    {
+      "word": "ister",
+      "start": 61.31,
+      "end": 61.775
+    },
+    {
+      "word": "alınsın",
+      "start": 61.825,
+      "end": 62.755
+    },
+    {
+      "word": "İsterlerse",
+      "start": 62.805,
+      "end": 64.116
+    },
+    {
+      "word": "darılsın",
+      "start": 64.166,
+      "end": 65.267
+    },
+    {
+      "word": "Onu",
+      "start": 69.063,
+      "end": 69.582
+    },
+    {
+      "word": "bunu",
+      "start": 69.632,
+      "end": 70.233
+    },
+    {
+      "word": "bilmem,",
+      "start": 70.283,
+      "end": 71.051
+    },
+    {
+      "word": "karışmam",
+      "start": 71.101,
+      "end": 72.778
+    },
+    {
+      "word": "Kim",
+      "start": 72.828,
+      "end": 73.199
+    },
+    {
+      "word": "ne",
+      "start": 73.219,
+      "end": 73.399
+    },
+    {
+      "word": "derse",
+      "start": 73.419,
+      "end": 73.769
+    },
+    {
+      "word": "desin",
+      "start": 73.789,
+      "end": 73.969
+    },
+    {
+      "word": "lan!",
+      "start": 73.989,
+      "end": 75.281
+    },
+    {
+      "word": "Ben",
+      "start": 75.301,
+      "end": 75.751
+    },
+    {
+      "word": "alınıp",
+      "start": 75.771,
+      "end": 76.776
+    },
+    {
+      "word": "satılmam",
+      "start": 76.796,
+      "end": 78.683
+    },
+    {
+      "word": "Onlar",
+      "start": 78.703,
+      "end": 79.417
+    },
+    {
+      "word": "ister",
+      "start": 79.437,
+      "end": 80.15
+    },
+    {
+      "word": "alınsın",
+      "start": 80.17,
+      "end": 82.079
+    },
+    {
+      "word": "İsterlerse",
+      "start": 82.099,
+      "end": 83.472
+    },
+    {
+      "word": "satılsın",
+      "start": 83.492,
+      "end": 84.542
+    },
+    {
+      "word": "Seni",
+      "start": 84.562,
+      "end": 85.095
+    },
+    {
+      "word": "kendime",
+      "start": 85.115,
+      "end": 86.005
+    },
+    {
+      "word": "sakladım",
+      "start": 86.025,
+      "end": 87.023
+    },
+    {
+      "word": "Hepsini",
+      "start": 87.043,
+      "end": 87.916
+    },
+    {
+      "word": "ben",
+      "start": 87.936,
+      "end": 88.248
+    },
+    {
+      "word": "hesapladım",
+      "start": 88.268,
+      "end": 89.511
+    },
+    {
+      "word": "Seni",
+      "start": 89.531,
+      "end": 90.06
+    },
+    {
+      "word": "kendime",
+      "start": 90.08,
+      "end": 91.199
+    },
+    {
+      "word": "sakladım",
+      "start": 91.219,
+      "end": 92.21
+    },
+    {
+      "word": "Hepsini",
+      "start": 92.23,
+      "end": 93.142
+    },
+    {
+      "word": "ben",
+      "start": 93.162,
+      "end": 93.403
+    },
+    {
+      "word": "hesapladım",
+      "start": 93.423,
+      "end": 94.196
+    },
+    {
+      "word": "Onu",
+      "start": 94.216,
+      "end": 94.667
+    },
+    {
+      "word": "bunu",
+      "start": 94.687,
+      "end": 95.138
+    },
+    {
+      "word": "bilmem,",
+      "start": 95.158,
+      "end": 95.609
+    },
+    {
+      "word": "anlamam",
+      "start": 95.629,
+      "end": 96.306
+    },
+    {
+      "word": "Kim",
+      "start": 116.442,
+      "end": 116.808
+    },
+    {
+      "word": "ne",
+      "start": 116.858,
+      "end": 117.139
+    },
+    {
+      "word": "derse",
+      "start": 117.189,
+      "end": 117.915
+    },
+    {
+      "word": "desin",
+      "start": 117.965,
+      "end": 118.741
+    },
+    {
+      "word": "lan!",
+      "start": 118.791,
+      "end": 119.979
+    },
+    {
+      "word": "İşte",
+      "start": 120.029,
+      "end": 120.627
+    },
+    {
+      "word": "meydan,",
+      "start": 120.677,
+      "end": 121.593
+    },
+    {
+      "word": "işte",
+      "start": 121.643,
+      "end": 122.241
+    },
+    {
+      "word": "can",
+      "start": 122.291,
+      "end": 123.424
+    },
+    {
+      "word": "Onlar",
+      "start": 123.474,
+      "end": 124.065
+    },
+    {
+      "word": "ister",
+      "start": 124.115,
+      "end": 124.847
+    },
+    {
+      "word": "kapışsın",
+      "start": 124.897,
+      "end": 126.069
+    },
+    {
+      "word": "İsterlerse",
+      "start": 126.119,
+      "end": 128.342
+    },
+    {
+      "word": "barışsın",
+      "start": 128.392,
+      "end": 129.376
+    },
+    {
+      "word": "Seni",
+      "start": 137.473,
+      "end": 138.072
+    },
+    {
+      "word": "kendime",
+      "start": 138.122,
+      "end": 139.16
+    },
+    {
+      "word": "sakladım",
+      "start": 139.21,
+      "end": 140.318
+    },
+    {
+      "word": "Hepsini",
+      "start": 144.408,
+      "end": 145.244
+    },
+    {
+      "word": "ben",
+      "start": 145.294,
+      "end": 145.595
+    },
+    {
+      "word": "hesapladım",
+      "start": 145.645,
+      "end": 146.852
+    },
+    {
+      "word": "Seni",
+      "start": 151.369,
+      "end": 151.824
+    },
+    {
+      "word": "kendime",
+      "start": 151.874,
+      "end": 152.644
+    },
+    {
+      "word": "sakladım",
+      "start": 152.694,
+      "end": 153.561
+    },
+    {
+      "word": "Hepsini",
+      "start": 200.025,
+      "end": 200.816
+    },
+    {
+      "word": "ben",
+      "start": 200.866,
+      "end": 201.116
+    },
+    {
+      "word": "hesapladım",
+      "start": 201.146,
+      "end": 202.217
+    },
+    {
+      "word": "Seni",
+      "start": 202.267,
+      "end": 202.55
+    },
+    {
+      "word": "kendime",
+      "start": 202.57,
+      "end": 202.75
+    },
+    {
+      "word": "sakladım",
+      "start": 203.014,
+      "end": 203.438
+    },
+    {
+      "word": "Seni",
+      "start": 203.487,
+      "end": 203.968
+    },
+    {
+      "word": "kendime",
+      "start": 203.988,
+      "end": 204.709
+    },
+    {
+      "word": "sakladım",
+      "start": 204.729,
+      "end": 205.45
+    },
+    {
+      "word": "Hepsini",
+      "start": 206.992,
+      "end": 207.243
+    },
+    {
+      "word": "ben",
+      "start": 207.263,
+      "end": 207.443
+    },
+    {
+      "word": "hesapladım",
+      "start": 207.463,
+      "end": 207.713
+    },
+    {
+      "word": "Seni",
+      "start": 207.743,
+      "end": 207.923
+    },
+    {
+      "word": "kendime",
+      "start": 207.943,
+      "end": 208.123
+    },
+    {
+      "word": "sakladım",
+      "start": 208.143,
+      "end": 208.384
+    },
+    {
+      "word": "Hepsini",
+      "start": 208.404,
+      "end": 208.584
+    },
+    {
+      "word": "ben",
+      "start": 208.604,
+      "end": 208.784
+    },
+    {
+      "word": "hesapladım",
+      "start": 208.804,
+      "end": 209.054
+    }
+  ],
+  "audio_features": {
+    "duration": 241.02,
+    "tempo": 136.0,
+    "energy_mean": 0.0784,
+    "energy_std": 0.0354,
+    "spectral_centroid_mean": 1866.4
+  },
+  "creative_vision": {
+    "song_analysis": {
+      "artist": "Duman",
+      "title": "Seni Kendime Sakladım",
+      "album": "Seni Kendime Sakladım",
+      "cover_image_path": "/home/Veba/Projeler/lyric/output/covers/Duman - Seni Kendime Sakladım.png",
+      "genius_url": "https://genius.com/Duman-seni-kendime-sakladm-lyrics",
+      "detected_language": "tr",
+      "genre": "Hip-hop / Pop-Rap",
+      "mood": "defiant, determined, confident, possessive",
+      "energy_level": 0.7,
+      "tempo_bpm": 136.0,
+      "emotional_arc": [
+        {
+          "section": "intro",
+          "time_start": "0:00",
+          "time_end": "0:07",
+          "emotion": "anticipation, build-up"
+        },
+        {
+          "section": "verse_1",
+          "time_start": "0:07",
+          "time_end": "0:35",
+          "emotion": "defiance, dismissal of external opinions"
+        },
+        {
+          "section": "verse_2",
+          "time_start": "0:35",
+          "time_end": "1:00",
+          "emotion": "strong assertion of self-worth, independence"
+        },
+        {
+          "section": "chorus_1",
+          "time_start": "1:00",
+          "time_end": "1:35",
+          "emotion": "possessive determination, calculated love"
+        },
+        {
+          "section": "verse_3",
+          "time_start": "1:35",
+          "time_end": "2:00",
+          "emotion": "confrontational, challenging others"
+        },
+        {
+          "section": "chorus_2",
+          "time_start": "2:00",
+          "time_end": "2:30",
+          "emotion": "reinforced possessive determination"
+        },
+        {
+          "section": "outro",
+          "time_start": "2:30",
+          "time_end": "4:01",
+          "emotion": "fading determination, conclusion"
+        }
+      ],
+      "full_lyrics": "Onu bunu bilmem, anlamam\nKim ne derse desin lan!\nArkanızdan yol almam\nOnlar ister alınsın\nİsterlerse darılsın\nOnu bunu bilmem, karışmam\nKim ne derse desin lan!\nBen alınıp satılmam\nOnlar ister alınsın\nİsterlerse satılsın\nSeni kendime sakladım\nHepsini ben hesapladım\nSeni kendime sakladım\nHepsini ben hesapladım\nOnu bunu bilmem, anlamam\nKim ne derse desin lan!\nİşte meydan, işte can\nOnlar ister kapışsın\nİsterlerse barışsın\nSeni kendime sakladım\nHepsini ben hesapladım\nSeni kendime sakladım\nHepsini ben hesapladım\nSeni kendime sakladım\nSeni kendime sakladım\nHepsini ben hesapladım\nSeni kendime sakladım\nHepsini ben hesapladım"
+    },
+    "visual_design": {
+      "font_category": "modern-sans",
+      "font_weight": "bold",
+      "background_style": "dark-gradient-with-particles",
+      "color_palette": {
+        "background_primary": "#0a0a0f",
+        "background_secondary": "#1a1a2e",
+        "text_primary": "#f5f6fa",
+        "text_highlight": "#00f0ff",
+        "accent": "#ff2a70",
+        "neon_primary": "#00f0ff",
+        "neon_secondary": "#ff2a70"
+      }
+    },
+    "animation_style": {
+      "text_entrance": "fade-up",
+      "text_exit": "fade-out",
+      "highlight_effect": "glow",
+      "transition_speed": "medium",
+      "particle_effect": "floating-dust"
+    },
+    "lyric_formatting": {
+      "display_mode": "phrase",
+      "max_words_per_screen": 6,
+      "emphasis_words": []
+    }
+  }
+}
